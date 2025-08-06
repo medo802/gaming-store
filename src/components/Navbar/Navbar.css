@@ -1,0 +1,124 @@
+.navbar{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background-color: blue !important;
+    padding: 25px 150px;
+    padding-left: 2 ;
+    color: #fff !important;
+    width: 100% !important;
+    background-image: url(../../assets/images/page-heading-bg.jpg);
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    width: 100%;
+    left: 0;
+    text-transform: capitalize !important;
+}
+
+
+.navbar ul{
+    width: 100% !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.navbar ul li{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    list-style: none !important;
+    gap: 20px !important;
+    margin: 15px;
+    border-radius: 30px !important;
+    transition: 0.5s;
+
+}
+
+.navbar ul li a{
+    color: #fff !important;
+    padding: 10px 15px !important;
+    font-weight: 400 !important;
+
+}
+
+
+.navbar ul li.active{
+ background-color: #1b7ffa !important;
+}
+
+
+.navbar ul li:hover:not(:nth-child(5)){
+  
+     background-color: #1b7ffa !important;
+}
+
+
+
+.navbar ul li .icon_nav{
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.navbar ul li .icon_nav:hover{
+
+    color:blue !important;
+
+}
+
+
+
+
+
+
+
+.custom-navbar {
+  background-image: url(../../assets/images/page-heading-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 20px 60px;
+  z-index: 10;
+}
+
+.logo {
+  max-height: 50px;
+}
+
+.nav-link {
+  color: white !important;
+  padding: 10px 15px;
+  transition: 0.3s;
+  border-radius: 25px;
+}
+
+.nav-link:hover,
+.nav-item.active .nav-link {
+  background-color: #1b7ffa;
+}
+
+.icon_nav {
+  font-size: 20px;
+  color: white;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.icon_nav:hover {
+  color: #1b7ffa;
+}
+
+
+
+.navbar-brand{
+
+  padding: 10px 60px;
+}
+
+
+
+
+

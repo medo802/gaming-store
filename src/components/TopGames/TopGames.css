@@ -1,0 +1,94 @@
+.TopGames {
+
+    margin-top: 150px;
+    padding: 150px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 60px;
+    background-color: #f7f7f7;
+    border-radius: 150px;
+
+}
+
+
+
+
+.TopGames .treanding_title{
+
+    justify-content: space-between;
+    padding: 0 30px;
+    width: 100%;
+}
+
+
+.TopGames .treanding_title div{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    text-transform: uppercase;
+    gap: 20px;
+
+}
+
+.TopGames .treanding_title div span{
+     color:  var(--secondary-color);
+     font-weight: 800;
+
+}
+
+.TopGames .treanding_title div b{
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+    text-transform: capitalize;
+
+}
+
+
+
+.TopGames .treanding_title button{
+
+    padding: 10px 15px;
+    border-radius: 15px;
+
+
+}
+
+
+
+.TopGames .container_top_games{
+    padding:  0px 30px;
+}
+
+
+.TopGames .container_top_games .card .card-boody{
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transform: translateY(10px);
+
+}
+
+
+.TopGames .container_top_games .card .card-boody span{
+ 
+    opacity: 0.7;
+}
+
+
+
+.TopGames .container_top_games .card .card-boody b{
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+.TopGames .container_top_games .card .card-boody button{
+    border-radius: 15px;
+
+}

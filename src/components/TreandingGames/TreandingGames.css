@@ -1,0 +1,138 @@
+.TreandingGames {
+
+    margin-top: 150px;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 60px;
+
+}
+
+
+
+.TreandingGames .treanding_title{
+
+    justify-content: space-between;
+    padding: 0 30px;
+    width: 100%;
+}
+
+
+.TreandingGames .treanding_title div{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    text-transform: uppercase;
+    gap: 20px;
+
+}
+
+.TreandingGames .treanding_title div span{
+     color:  var(--secondary-color);
+     font-weight: 800;
+
+}
+
+.TreandingGames .treanding_title div b{
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+    text-transform: capitalize;
+
+}
+
+
+
+.TreandingGames .treanding_title button{
+
+    padding: 10px 15px;
+    border-radius: 15px;
+
+
+}
+
+.container_treanding{
+    
+}
+
+
+.container_treanding .row div .card{
+
+    
+}
+
+.container_treanding .row div .card .card-boody{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: #e9ecef;
+
+
+
+}
+.container_treanding .row div .card .card-boody div:nth-child(1){
+   
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+
+}
+
+
+.container_treanding .row div .card .card-boody div:nth-child(1) span{
+    opacity: 0.8;
+    font-size: 16px;
+}
+.container_treanding .row div .card .card-boody div:nth-child(1) b{
+    
+    font-weight:600 ; 
+    color: black;
+    font-size: 18px;
+
+}
+
+
+
+.container_treanding .row div .card .card-boody div:nth-child(2){
+   
+    width: 30px;
+    height: 30px;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+
+}
+
+
+.container_treanding .row div .card .card-img{
+
+    position: relative;
+}
+
+
+.container_treanding .row div .card .card-img img{
+
+    width: 100%;
+}
+
+
+.card-img b{
+
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    color: #fff;
+    background-color: var(--main-color);
+    padding: 5px 10px;
+    border-radius: 15px;
+
+}

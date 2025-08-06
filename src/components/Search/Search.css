@@ -1,0 +1,23 @@
+.search-section {
+  background-color: #f8f9fa;
+}
+
+.search-form input {
+  height: 45px;
+  font-size: 16px;
+}
+
+.card {
+  transition: transform 0.3s ease;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}

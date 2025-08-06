@@ -1,0 +1,28 @@
+
+.container_cart .card .card-boody{
+  display: flex;
+  flex-direction: column;
+
+}
+
+.container_cart .card .card-boody button{
+
+  width: max-content;
+}
+
+
+.container_cart .card .card-boody div{
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 15px;
+}
+
+
+.empty-cart {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  font-size: 1.1rem;
+}

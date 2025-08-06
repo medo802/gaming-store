@@ -1,0 +1,107 @@
+.Shop{
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0px 50px;
+
+}
+
+.Shop .shop_title{
+
+    height: 40vh;
+    background-image: url(../../assets/images/page-heading-bg.jpg);
+    width: 100% ;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+    border-radius: 0 0 80px 80px ;
+}
+
+
+.Shop .shop_title b{
+
+    font-size: 35px;
+    color: #fff;
+
+}
+
+
+
+
+
+.container_shop .row div .card .card-boody{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: #e9ecef;
+
+
+
+}
+.container_shop .row div .card .card-boody div:nth-child(1){
+   
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+
+}
+
+
+.container_shop .row div .card .card-boody div:nth-child(1) span{
+    opacity: 0.8;
+    font-size: 16px;
+}
+.container_shop .row div .card .card-boody div:nth-child(1) b{
+    
+    font-weight:600 ; 
+    color: black;
+    font-size: 18px;
+
+}
+
+
+
+.container_shop .row div .card .card-boody div:nth-child(2){
+   
+    width: 30px;
+    height: 30px;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+
+}
+
+
+.container_shop .row div .card .card-img{
+
+    position: relative;
+}
+
+
+.container_shop .row div .card .card-img img{
+
+    width: 100%;
+}
+
+
+.card-img b{
+
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    color: #fff;
+    background-color: var(--main-color);
+    padding: 5px 10px;
+    border-radius: 15px;
+
+}

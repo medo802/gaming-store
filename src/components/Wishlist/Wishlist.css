@@ -1,0 +1,28 @@
+
+.container_Wishlist .card .card-boody{
+  display: flex;
+  flex-direction: column;
+
+}
+
+.container_Wishlist .card .card-boody button{
+
+  width: max-content;
+}
+
+
+.container_Wishlist .card .card-boody div{
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 15px;
+}
+
+
+.empty-Wishlist {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  font-size: 1.1rem;
+}

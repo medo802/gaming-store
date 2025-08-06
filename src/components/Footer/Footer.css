@@ -1,0 +1,18 @@
+footer{
+    position: relative;
+    bottom: 0;
+    left: 0;
+   
+    background-color: var(--main-color);
+    display: flex;
+     height: 150px;
+     border-radius:  60px 60px 0 0 ;
+
+}
+
+
+footer p{
+    color: #fff;
+    padding:  30px;
+    font-size: 20px;
+}

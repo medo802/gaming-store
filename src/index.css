@@ -1,0 +1,82 @@
+*{
+
+    margin: 0;
+    padding: 0;
+}
+
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900");
+
+
+
+:root{
+
+    --main-color : #0d6efd ;
+    --secondary-color : #ee626b ;  
+}
+
+body{
+
+        font-family: Verdana, Arial, Helvetica, sans-serif;
+        /* height: 5000px; */
+
+}
+
+
+
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.addToCart-btn{
+    transition: 0.8s;
+}
+
+.addToCart-btn:active{
+
+    transform: rotate(360deg);
+}
+
+
+.cart-total {
+  margin-top: 20px;
+  padding: 15px 20px;
+  background-color: #f7f7f7;
+  border-radius: 10px;
+  text-align: right;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.wishlist-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #28a745; /* لون أخضر */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transition: 0.5s;
+}
+
+.wishlist-icon:hover {
+  background-color: #28a745;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+
+.wishlist-icon:active{
+
+    transform: rotate(360deg);
+}

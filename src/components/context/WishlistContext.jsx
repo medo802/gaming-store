@@ -1,0 +1,23 @@
+import React, { createContext  } from 'react'
+import useWishlist from '../../hooks/useWishlist'
+
+
+export const  wishlistContext = createContext()
+
+export const WishlistContextProvider = (props) => {
+   
+    
+    const {wishlist, addToWishlist , deleteFromWishlist } = useWishlist()
+
+
+
+    return (
+     <wishlistContext.Provider value={{wishlist, addToWishlist , deleteFromWishlist }}>
+
+        {props.children}
+
+     </wishlistContext.Provider>
+    )
+}
+
+

@@ -1,0 +1,71 @@
+.container_deal{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    padding: 15px 30px;
+}
+
+.container_deal .card{
+
+    display: flex;
+    flex-direction: column;   
+    gap: 20px;
+    padding: 15px 40px;
+    background-color: #e9ecef46;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+
+}
+
+
+
+.container_deal .card span{
+    font-size: 16px;
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-transform: uppercase;
+
+
+}
+.container_deal .card b{
+    font-size: 40px;
+}
+.container_deal .card p{}
+.container_deal .card button{
+
+    width: max-content;
+
+}
+
+
+.container_deal .card div{ 
+    position: relative;
+    width: 300px;
+    height: 50px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+.container_deal .card div input{
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+}
+.container_deal .card div button{
+
+    position: absolute;
+    right: 0;
+    top: 0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+}
+
